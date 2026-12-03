@@ -9,17 +9,25 @@ Kullanıcıdan işlem türü ve sayılar alınarak sonuç hesaplanır. Program, 
 
 - Kullanıcıdan işlem türünü alıp dört temel matematik işlemini yapmak  
 - Döngü ve koşullu ifadelerle etkileşimli program geliştirmek  
-- Hata yakalama (`try-except`) ile hatalı girişlere karşı koruma sağlamak
+- Bölme işleminde geçersiz sayı ve sıfıra bölme hatalarını yakalamak
 
 ---
 
 ## 🧰 Gereksinimler
 
-- Python  yüklü olmalıdır
+- Python 3 yeterlidir; ek paket gerekmez.
 
 ---
 
 ## ⚙️ Kullanım
+
+Depo klasöründe terminali açıp şu komutu çalıştırın. Dosya adında boşluk olduğu için tırnakları koruyun:
+
+```bash
+python "hesap makınesi.py"
+```
+
+Sisteminizde Python 3 komutu `python3` ise `python` yerine onu kullanın.
 
 Programı çalıştırdığınızda aşağıdaki işlem listesini göreceksiniz:
 
@@ -43,14 +51,14 @@ Programı çalıştırdığınızda aşağıdaki işlem listesini göreceksiniz:
 ## 🧠 Proje Özeti
 
 - Kullanıcının seçtiği işleme göre hesaplama yapılır  
-- Yanlış giriş veya sıfıra bölme durumunda kullanıcı bilgilendirilir  
+- Geçersiz menü seçimleri ve bölmede oluşan hatalar ekrana bildirilir  
 - Program `q` ile çıkılana kadar devam eder
 
 ---
 
 ## ⚠️ Uyarılar
 
-- Sadece sayısal değerler girilmelidir  
+- Girdiler tam sayı olmalıdır. Toplama, çıkarma ve çarpmada geçersiz bir değer girilirse program kapanır; bölmede uyarı verip menüye döner.  
 - Bölmede bölen 0 olamaz, hata mesajı gösterilir  
 - İşlem seçiminde listede olmayan bir sayı girilirse uyarı verilir
 
